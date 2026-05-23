@@ -3,10 +3,10 @@ import { Star, Quote } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Marina Silva",
-    role: "Desenvolvedora Frontend",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Marina",
-    content: "Impressionante! Recebi 3 propostas de emprego em menos de um mês depois de colocar meu portfólio no ar. O design é incrível e totalmente profissional.",
+    name: "Antônia Muniz",
+    role: "Estudante de Arquitetura e Urbanismo",
+    avatar: "https://media.licdn.com/dms/image/v2/D4E03AQHkQwVKIAoOzg/profile-displayphoto-crop_800_800/B4EZ4OF8ZGG8AM-/0/1778352903280?e=1779926400&v=beta&t=-iqOZkdDzZwgU1bIZ4byR2dfMu9mZFedaI4ywnLHvO4",
+    content: "",
     rating: 5
   },
   {

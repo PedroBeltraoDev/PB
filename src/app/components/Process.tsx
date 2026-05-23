@@ -114,7 +114,7 @@ export function Process() {
               <div className="w-2 h-2 rounded-full bg-white/70 animate-pulse" />
               <span className="text-white font-semibold">Prazo de entrega:</span>
             </div>
-            <span className="text-slate-300">de 2 a 4 dias</span>
+            <span className="text-slate-300">de 2 a 4 dias úteis</span>
           </div>
         </motion.div>
       </div>

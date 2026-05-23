@@ -5,7 +5,7 @@ import { Plus } from "lucide-react";
 const faqs = [
   {
     question: "Quanto tempo demora para criar meu portfólio?",
-    answer: "O prazo médio de entrega é de 2 a 4 dias após o recebimento de todas as suas informações."
+    answer: "O prazo médio de entrega é de 2 a 4 dias úteis após o recebimento de todas as suas informações."
   },
   {
     question: "Preciso ter experiência técnica para ter um portfólio?",

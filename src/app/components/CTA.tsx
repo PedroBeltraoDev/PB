@@ -54,7 +54,7 @@ export function CTA() {
                     rel="noopener noreferrer"
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
-                    className="group w-full sm:w-auto px-8 py-4 border border-white/10 rounded-xl flex items-center justify-center gap-3 hover:border-white/20 transition-all"
+                    className="group w-full sm:w-auto px-8 py-4 bg-emerald-500 text-white rounded-xl flex items-center justify-center gap-3 hover:bg-emerald-600 transition-all"
                   >
                     <MessageCircle className="w-5 h-5 text-white" />
                     <span className="font-semibold text-white">Chamar no WhatsApp</span>
@@ -65,7 +65,7 @@ export function CTA() {
                 <div className="pt-8 grid gap-4 sm:grid-cols-3 text-sm text-muted-foreground">
                   <div className="flex items-center gap-2 justify-center sm:justify-start">
                     <CheckCircle className="w-4 h-4 text-slate-200" />
-                    <span>Entrega em 24-48h</span>
+                    <span>Entrega em até 5 dias úteis</span>
                   </div>
                   <div className="flex items-center gap-2 justify-center sm:justify-start">
                     <CheckCircle className="w-4 h-4 text-slate-200" />

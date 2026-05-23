@@ -1,0 +1,21 @@
+import{c as o,j as e,m as i,S as r}from"./index-CXDj1vuj.js";import{R as n}from"./rocket-GP-dzavy.js";/**
+ * @license lucide-react v0.487.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const l=[["path",{d:"m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526",key:"1yiouv"}],["circle",{cx:"12",cy:"8",r:"6",key:"1vp47v"}]],c=o("award",l);/**
+ * @license lucide-react v0.487.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const d=[["circle",{cx:"11",cy:"11",r:"8",key:"4ej97u"}],["path",{d:"m21 21-4.3-4.3",key:"1qie3q"}]],m=o("search",d);/**
+ * @license lucide-react v0.487.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const p=[["rect",{width:"14",height:"20",x:"5",y:"2",rx:"2",ry:"2",key:"1yt0o3"}],["path",{d:"M12 18h.01",key:"mhygvu"}]],u=o("smartphone",p);/**
+ * @license lucide-react v0.487.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const x=[["path",{d:"M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z",key:"1xq2db"}]],h=o("zap",x),g=[{icon:r,title:"Visual Profissional",description:"Design moderno e elegante que destaca suas habilidades e projetos de forma impactante",gradient:"from-slate-700 to-slate-600"},{icon:u,title:"100% Responsivo",description:"Perfeito em qualquer dispositivo - desktop, tablet ou smartphone",gradient:"from-slate-800 to-slate-700"},{icon:h,title:"Entrega Rápida",description:"Seu portfólio pronto o quanto antes. Rapidez sem comprometer a qualidade",gradient:"from-slate-700 to-slate-600"},{icon:n,title:"Deploy Incluso",description:"Publicamos seu portfólio online disponível na internet em qualquer lugar do mundo",gradient:"from-slate-800 to-slate-700"},{icon:m,title:"SEO Otimizado",description:"Configuração básica de SEO para melhorar sua visibilidade online",gradient:"from-slate-700 to-slate-600"},{icon:c,title:"Design Moderno",description:"Tendências atuais de design, animações suaves e microinterações",gradient:"from-slate-800 to-slate-700"}];function b(){return e.jsxs("section",{className:"relative py-24 px-4 overflow-hidden",children:[e.jsx("div",{className:"absolute inset-0 bg-gradient-to-b from-background via-slate-950/10 to-background"}),e.jsxs("div",{className:"relative max-w-7xl mx-auto",children:[e.jsxs(i.div,{initial:{opacity:0,y:20},whileInView:{opacity:1,y:0},viewport:{once:!0},className:"text-center mb-16 space-y-4",children:[e.jsxs("h2",{className:"text-4xl md:text-5xl font-bold text-white",children:["Por que escolher",e.jsx("br",{}),"nosso serviço?"]}),e.jsx("p",{className:"text-xl text-muted-foreground max-w-2xl mx-auto",children:"Tudo que você precisa para se destacar no mercado profissional."})]}),e.jsx("div",{className:"grid md:grid-cols-2 lg:grid-cols-3 gap-6",children:g.map((t,a)=>{const s=t.icon;return e.jsx(i.div,{initial:{opacity:0,y:20},whileInView:{opacity:1,y:0},viewport:{once:!0},transition:{delay:a*.1},whileHover:{y:-5},className:"group relative",children:e.jsxs("div",{className:"relative h-full p-8 rounded-2xl bg-gradient-to-br from-white/[0.05] to-white/[0.02] border border-white/10 backdrop-blur-sm hover:border-white/20 transition-all",children:[e.jsx("div",{className:"mb-6",children:e.jsx("div",{className:`w-14 h-14 rounded-xl bg-gradient-to-br ${t.gradient} flex items-center justify-center`,children:e.jsx(s,{className:"w-7 h-7 text-white"})})}),e.jsx("h3",{className:"text-xl font-semibold mb-3 text-white group-hover:text-slate-200 transition-colors",children:t.title}),e.jsx("p",{className:"text-muted-foreground leading-relaxed",children:t.description}),e.jsx("div",{className:`absolute inset-0 rounded-2xl bg-gradient-to-br ${t.gradient} opacity-0 group-hover:opacity-10 blur-xl transition-opacity -z-10`})]})},t.title)})})]})]})}export{b as Benefits};

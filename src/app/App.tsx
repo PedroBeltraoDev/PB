@@ -1,25 +1,29 @@
+import { lazy, Suspense } from "react";
 import { Hero } from "./components/Hero";
-import { Benefits } from "./components/Benefits";
-import { BeforeAfter } from "./components/BeforeAfter";
-import { Templates } from "./components/Templates";
-import { Process } from "./components/Process";
-import { Testimonials } from "./components/Testimonials";
-import { FAQ } from "./components/FAQ";
-import { CTA } from "./components/CTA";
-import { Footer } from "./components/Footer";
+
+const Benefits = lazy(() => import("./components/Benefits").then((module) => ({ default: module.Benefits })));
+const BeforeAfter = lazy(() => import("./components/BeforeAfter").then((module) => ({ default: module.BeforeAfter })));
+const Templates = lazy(() => import("./components/Templates").then((module) => ({ default: module.Templates })));
+const Process = lazy(() => import("./components/Process").then((module) => ({ default: module.Process })));
+const Testimonials = lazy(() => import("./components/Testimonials").then((module) => ({ default: module.Testimonials })));
+const FAQ = lazy(() => import("./components/FAQ").then((module) => ({ default: module.FAQ })));
+const CTA = lazy(() => import("./components/CTA").then((module) => ({ default: module.CTA })));
+const Footer = lazy(() => import("./components/Footer").then((module) => ({ default: module.Footer })));
 
 export default function App() {
   return (
     <div className="min-h-screen bg-background text-foreground dark">
       <Hero />
-      <Benefits />
-      <BeforeAfter />
-      <Templates />
-      <Process />
-      <Testimonials />
-      <FAQ />
-      <CTA />
-      <Footer />
+      <Suspense fallback={null}>
+        <Benefits />
+        <BeforeAfter />
+        <Templates />
+        <Process />
+        <Testimonials />
+        <FAQ />
+        <CTA />
+        <Footer />
+      </Suspense>
     </div>
   );
 }
